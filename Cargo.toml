@@ -3,7 +3,14 @@ name = "rs-converror4bfloat16"
 version = "0.1.0"
 edition = "2024"
 
+description = "Basic error stats for f32 to bfloat16 conversion"
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-converror4bfloat16"
+documentation = "https://doc.rs/rs-converror4bfloat16/latest"
+keywords = ["bfloat16", "error", "float", "stat", "wasi"]
+
 exclude = [
+  "converror4bfloat16.wasm",
 ]
 
 [lints.rust]
